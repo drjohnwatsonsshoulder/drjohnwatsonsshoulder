@@ -1,4 +1,4 @@
-  <h6>Introduction. | Dark Mode Preffered</h6>
+  <h6>Introduction | Prefferably Desktop , Dark Mode</h6>
 </blockquote>
 
 <p align="center">
@@ -21,16 +21,13 @@
 
 <hr>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./Mycroftquote1-ezgif.com-video-to-gif-converter.gif" width="100%" />
-    </td>
-    <td width="50%" valign="top">
-      <br>
-      <b><i>“Well, I suppose there's a heart somewhere inside me. I don't imagine it's much of a target, but why don't we try for that?”</i></b>
-      <br><br>
-      <sub>— Mycroft Holmes</sub>
-    </td>
-  </tr>
-</table>
+<img align="left" src="./Mycroftquote1-ezgif.com-video-to-gif-converter.gif" width="48%" />
+
+<p align="right">
+  <br>
+  <b><i> &emsp;&emsp;&emsp; “Well, I suppose there's a heart somewhere inside me. I don't imagine it's much of a target, but why don't we try for that?”</i></b>
+  <br><br>
+  <sub> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;—Mycroft Holmes</sub>
+</p>
+
+<br clear="all" />
