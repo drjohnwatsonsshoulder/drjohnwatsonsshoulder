@@ -3,7 +3,7 @@
 </blockquote>
 
 <p align="center">
-  <img src="./Untitled608.png" width="70%" />
+  <img src="./Untitled608.png" width="80%" />
 </p>
 
 <hr>
@@ -17,5 +17,5 @@
 <hr>
 
 <p align="center">
-  <img src="./Untitled607_20261227182653.png" width="45%" />
+  <img src="./Untitled607_20261227182653.png" width="65%" />
 </p>
