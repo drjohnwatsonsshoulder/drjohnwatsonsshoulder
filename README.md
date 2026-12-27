@@ -1,5 +1,5 @@
 <blockquote>
-  <h6>Introduction.</h6>
+  <h6>Introduction. | Dark Mode Preffered</h6>
 </blockquote>
 
 <p align="center">
