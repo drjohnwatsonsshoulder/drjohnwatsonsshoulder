@@ -17,5 +17,5 @@
 <hr>
 
 <p align="center">
-  <img src="./Untitled607_20261227182653.png" width="65%" />
+  <img src="./Untitled607_20261227182653.png" width="55%" />
 </p>
