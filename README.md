@@ -42,6 +42,10 @@
   </tr>
 </table>
 
+<p align="center">
+  <img src="./JohnorMycroft.png" width="80%" />
+</p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
