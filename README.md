@@ -44,6 +44,8 @@
 
 <p align="center">
   <img src="./JohnorMycroft.png" width="80%" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&style=italic&size=12&duration=1&pause=999999&color=FFBF00&center=true&vCenter=true&width=600&height=24&lines=%E2%80%9CYou+choose+one+and+kill+the+other.+You+have+to+choose%E2%80%94family+or+friend.+Mycroft+or+John+Watson%3F%E2%80%9D" />
 </p>
 
 <table>
