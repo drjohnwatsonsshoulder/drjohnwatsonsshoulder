@@ -1,5 +1,5 @@
 <blockquote>
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=13&duration=1&pause=999999&color=FFBF00&vCenter=true&width=320&height=24&lines=%23+%7C+Preferably+Desktop%2C+Dark+Mode" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=13&duration=1&pause=999999&color=FFBF00&vCenter=true&width=320&height=24&lines=%23+%7C+Preferably+PC+/+Laptop%2C+Dark+Mode" />
 </blockquote>
 
 <p align="center">
