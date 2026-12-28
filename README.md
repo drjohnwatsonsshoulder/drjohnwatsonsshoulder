@@ -9,7 +9,7 @@
 <hr>
 
 <p align="center">
-  <b>[Dr. John Watson & Mycrofr Holmes's #1 Fan]</b>
+  <b>[Dr. John Watson & Mycroft Holmes's #1 Fan]</b>
   <br>
   “𝘐 𝘯𝘦𝘷𝘦𝘳 𝘭𝘰𝘷𝘦𝘥 𝘵𝘰 𝘩𝘢𝘷𝘦 𝘢 𝘮𝘺𝘴𝘵𝘦𝘳𝘺 𝘶𝘯𝘦𝘹𝘱𝘭𝘢𝘪𝘯𝘦𝘥.”
 </p>
