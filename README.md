@@ -1,5 +1,5 @@
 <blockquote>
-  <h6># | Preferably Desktop, Dark Mode</h6>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=13&duration=1&pause=999999&color=FFBF00&vCenter=true&width=350&height=25&lines=%23+%7C+Preferably+Desktop%2C+Dark+Mode" />
 </blockquote>
 
 <p align="center">
@@ -9,9 +9,9 @@
 <hr>
 
 <p align="center">
-  <b>[Dr. John Watson & Mycroft Holmes's #1 Fan]</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=18&duration=1&pause=999999&color=FFBF00&center=true&vCenter=true&width=500&height=30&lines=%5BDr.+John+Watson+%26+Mycroft+Holmes's+%231+Fan%5D" />
   <br>
-  “𝘐 𝘯𝘦𝘷𝘦𝘳 𝘭𝘰𝘷𝘦𝘥 𝘵𝘰 𝘩𝘢𝘷𝘦 𝘢 𝘮𝘺𝘴𝘵𝘦𝘳𝘺 𝘶𝘯𝘦𝘹𝘱𝘭𝘢𝘪𝘯𝘦𝘥.”
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&style=italic&size=15&duration=1&pause=999999&color=FFBF00&center=true&vCenter=true&width=500&height=28&lines=%E2%80%9CI+never+loved+to+have+a+mystery+unexplained.%E2%80%9D" />
 </p>
 
 <hr>
@@ -21,14 +21,17 @@
 </p>
 
 <hr>
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <br><br>
       <blockquote>
-        <b><i>&emsp;&emsp;“—𝘈𝘳𝘦 𝘺𝘰𝘶 𝘰𝘬𝘢𝘺?”<br>&emsp;&emsp;“𝘕𝘰, 𝘐'𝘮 𝘯𝘰𝘵 𝘰𝘬𝘢𝘺. 𝘐'𝘮 𝘯𝘦𝘷𝘦𝘳 𝘨𝘰𝘯𝘯𝘢 𝘣𝘦 𝘰𝘬𝘢𝘺. 𝘞𝘦 𝘫𝘶𝘴𝘵 𝘩𝘢𝘷𝘦 𝘵𝘰 𝘢𝘤𝘤𝘦𝘱𝘵 𝘵𝘩𝘢𝘵. 𝘐𝘵 𝘪𝘴 𝘸𝘩𝘢𝘵 𝘪𝘵 𝘪𝘴.”</i></b>
+        <img src="https://readme-typing-svg.demolab.com?font=Georgia&style=italic&weight=700&size=15&duration=1&pause=999999&color=FFBF00&vCenter=true&multiline=true&width=360&height=115&lines=+%E2%80%9C%E2%80%94Are+you+okay%3F%E2%80%9D;+%E2%80%9CNo%2C+I'm+not+okay.+I'm+never+gonna+be;+okay.+We+just+have+to+accept+that.;+It+is+what+it+is.%E2%80%9D" />
       </blockquote>
- <p><sub> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; — 𝘑𝘰𝘩𝘯 𝘏. 𝘞𝘢𝘵𝘴𝘰𝘯<p><sub>
+      <p align="right">
+        <img src="https://readme-typing-svg.demolab.com?font=Georgia&style=italic&size=13&duration=1&pause=999999&color=FFBF00&vCenter=true&width=160&height=25&lines=%E2%80%94+John+H.+Watson" />
+      </p>
     </td>
     <td width="50%" valign="top">
       <img src="./Johnquoteitsnotok-ezgif.com-video-to-gif-converter.gif" width="100%" />
@@ -44,6 +47,11 @@
     <td width="50%" valign="top">
       <br><br>
       <blockquote>
-        <b><i>&emsp;&emsp;“𝘞𝘦𝘭𝘭, 𝘐 𝘴𝘶𝘱𝘱𝘰𝘴𝘦 𝘵𝘩𝘦𝘳𝘦'𝘴 𝘢 𝘩𝘦𝘢𝘳𝘵 𝘴𝘰𝘮𝘦𝘸𝘩𝘦𝘳𝘦 𝘪𝘯𝘴𝘪𝘥𝘦 𝘮𝘦. 𝘐 𝘥𝘰𝘯'𝘵 𝘪𝘮𝘢𝘨𝘪𝘯𝘦 𝘪𝘵'𝘴 𝘮𝘶𝘤𝘩 𝘰𝘧 𝘢 𝘵𝘢𝘳𝘨𝘦𝘵, 𝘣𝘶𝘵 𝘸𝘩𝘺 𝘥𝘰𝘯'𝘵 𝘸𝘦 𝘵𝘳𝘺 𝘧𝘰𝘳 𝘵𝘩𝘢𝘵?”</i></b>
+        <img src="https://readme-typing-svg.demolab.com?font=Georgia&style=italic&weight=700&size=15&duration=1&pause=999999&color=FFBF00&vCenter=true&multiline=true&width=360&height=115&lines=+%E2%80%9CWell%2C+I+suppose+there's+a+heart;+somewhere+inside+me.+I+don't+imagine;+it's+much+of+a+target%2C+but+why+don't;+we+try+for+that%3F%E2%80%9D" />
       </blockquote>
-      <p><sub> &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; — 𝘔𝘺𝘤𝘳𝘰𝘧𝘵 𝘏𝘰𝘭𝘮𝘦𝘴</sub></p>
+      <p align="right">
+        <img src="https://readme-typing-svg.demolab.com?font=Georgia&style=italic&size=13&duration=1&pause=999999&color=FFBF00&vCenter=true&width=160&height=25&lines=%E2%80%94+Mycroft+Holmes" />
+      </p>
+    </td>
+  </tr>
+</table>
