@@ -1,4 +1,4 @@
-<img width="800" height="449" alt="Johnquoteitsnotok-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/6eb48635-9c8a-4b94-83ea-74b094c502a7" /><blockquote>
+
   <h6>Introduction | Preferably Desktop, Dark Mode</h6>
 </blockquote>
 
